@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mimouni Courtage Travaux – Site Portfolio</title>
+  <link rel="icon" href="https://i.ibb.co/WsF7f5q/favicon-m.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family:'Roboto', sans-serif; color:#333; background:#f5f7fa; line-height:1.6;}
+    .hero {background-image: url('https://images.unsplash.com/photo-1593032465170-61e9a77a5f61?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; position: relative; color: white;}
+    .hero-overlay {background: rgba(128,0,128,0.75); padding: 80px 20px 20px 20px; text-align: center;}
+    .hero h1 {font-family:'Montserrat', sans-serif; font-size:3em; color:#fff;}
+    .sticky-nav {position: sticky; top:0; background: rgba(128,0,128,0.95); z-index:999; box-shadow: 0 4px 6px rgba(0,0,0,0.2);}
+    .sticky-nav ul {list-style:none; display:flex; justify-content:center; gap:30px; padding:15px 0;}
+    .sticky-nav a {color:white; text-decoration:none; font-weight:500; transition:color 0.3s;}
+    .sticky-nav a:hover {color:#d6b3ff;}
+    section {padding:80px 20px; max-width:1200px; margin:auto;}
+    h2 {margin-bottom:30px; font-family:'Montserrat', sans-serif; color:#800080; font-size:2em;}
+    p {font-size:1.1em; color:#555;}
+    .services, .realisations {display:flex; flex-wrap:wrap; gap:30px; justify-content:center;}
+    .service, .realisation {flex:1 1 300px; border-radius:15px; color:white; text-align:center; min-height:300px; display:flex; flex-direction:column; justify-content:flex-end; background-size:cover; background-position:center; position:relative; overflow:hidden; cursor:pointer;}
+    .service::before, .realisation::before {content:""; position:absolute; top:0; left:0; right:0; bottom:0; background: rgba(128,0,128,0.1); transition: backdrop-filter 0.5s, transform 0.5s; backdrop-filter: blur(0px);}
+    .service:hover::before, .realisation:hover::before {backdrop-filter: blur(2px); background: rgba(128,0,128,0.25);}
+    .service-content, .realisation-content {position:relative; z-index:1; transition: transform 0.5s;}
+    .service:hover .service-content, .realisation:hover .realisation-content {transform: scale(1.05);}
+    .service h3, .realisation h3 {margin-bottom:15px; font-size:1.5em; background-color: rgba(128,0,128,0.7); display:inline-block; padding:5px 10px; border-radius:5px;}
+    .service p, .realisation p {background-color: rgba(128,0,128,0.5); padding:10px; border-radius:5px;}
+    form {display:flex; flex-direction:column; gap:20px; max-width:500px; margin:auto; background:white; padding:40px; border-radius:15px;}
+    input, textarea {padding:15px; border:1px solid #ccc; border-radius:10px; font-size:1em;}
+    input:focus, textarea:focus {border-color:#800080; outline:none;}
+    button {padding:15px; border:none; background: linear-gradient(90deg,#b266ff,#800080); color:white; border-radius:10px; font-size:1.1em; cursor:pointer;}
+    button:hover {background: linear-gradient(90deg,#800080,#b266ff);}
+    #confirmation {margin-top:15px; color:green; display:none; font-weight:bold; text-align:center;}
+    footer {background:#4b004b; color:white; text-align:center; padding:30px 0; margin-top:50px;}
+    @media(max-width:768px){.services, .realisations {flex-direction:column;} .sticky-nav ul {flex-direction:column; gap:15px;}}
+  </style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-overlay"><h1>Mimouni Courtage Travaux</h1></div>
+  <nav class="sticky-nav"><ul><li><a href="#accueil">Accueil</a></li><li><a href="#services">Services</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#apropos">À propos</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</header>
+<section id="accueil"><h2>Bienvenue chez Mimouni Courtage Travaux</h2><p>Nous mettons notre expertise à votre service pour concrétiser vos projets de construction et de rénovation.</p></section>
+<section id="services"><h2>Nos Services</h2><div class="services"><div class="service" style="background-image:url('https://images.unsplash.com/photo-1590642917280-6dc0edb092b1?auto=format&fit=crop&w=800&q=80');"><div class="service-content"><h3>Rénovation Immobilière</h3><p>Nous prenons en charge tous types de projets de rénovation.</p></div></div><div class="service" style="background-image:url('https://images.unsplash.com/photo-1565182999561-1fa54f05b7e4?auto=format&fit=crop&w=800&q=80');"><div class="service-content"><h3>Travaux de Construction</h3><p>Nous accompagnons la construction neuve ou extensions de bâtiments.</p></div></div><div class="service" style="background-image:url('https://images.unsplash.com/photo-1581091870623-56be1fa15785?auto=format&fit=crop&w=800&q=80');"><div class="service-content"><h3>Optimisation de Budget</h3><p>Nous analysons les devis et négocions pour le meilleur rapport qualité-prix.</p></div></div></div></section>
+<section id="realisations"><h2>Nos Réalisations</h2><div class="realisations"><div class="realisation" style="background-image:url('https://images.unsplash.com/photo-1590608897129-79f7eab2e9ff?auto=format&fit=crop&w=800&q=80');"><div class="realisation-content"><h3>Rénovation Appartement</h3><p>Rénovation complète avec optimisation de l'espace et design moderne.</p></div></div><div class="realisation" style="background-image:url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80');"><div class="realisation-content"><h3>Extension Maison</h3><p>Ajout d'une extension avec intégration harmonieuse au bâtiment existant.</p></div></div><div class="realisation" style="background-image:url('https://images.unsplash.com/photo-1560448204-2f0a09d63b6c?auto=format&fit=crop&w=800&q=80');"><div class="realisation-content"><h3>Aménagement Bureau</h3><p>Aménagement d'un espace de travail moderne et fonctionnel.</p></div></div></div></section>
+<section id="apropos"><h2>À propos de nous</h2><p>Mimouni Courtage Travaux dispose de plus de 10 ans d'expérience dans la construction et rénovation.</p></section>
+<section id="contact"><h2>Contactez-nous</h2><form id="contactForm"><input type="text" name="nom" placeholder="Votre nom" required><input type="email" name="email" placeholder="Votre email" required><input type="text" name="sujet" placeholder="Sujet" required><textarea name="message" rows="5" placeholder="Votre message" required></textarea><button type="submit">Envoyer</button></form><p id="confirmation">Merci pour votre message ! Nous vous répondrons rapidement.</p></section>
+<footer><p>&copy; 2026 Mimouni Courtage Travaux. Tous droits réservés.</p></footer>
+<script>const form = document.getElementById('contactForm'); const confirmation = document.getElementById('confirmation'); form.addEventListener('submit', function(e){ e.preventDefault(); confirmation.style.display='block'; form.reset(); });</script>
+</body>
+</html>
